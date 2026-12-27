@@ -1,0 +1,6 @@
+{
+  "name": "Vantage — Interactive Data Dashboard",
+  "description": "An interactive multi-view data visualization dashboard supporting CSV, TSV, and JSON datasets with bar, line, area, donut, scatter, radar, distribution, and correlation views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
